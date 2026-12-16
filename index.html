@@ -1,158 +1,2097 @@
 
 
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>João Paulo Ivo | Content Creator & Videomaker Estratégico</title>
+    <meta name="description" content="Portfólio oficial de João Paulo Domingos Dantas Ivo. Criatividade sem estratégia é só barulho. Produção audiovisual, conteúdo estratégico, captação e gestão em Recife e Região Metropolitana.">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#030712">
 
-JPI João Paulo Ivo
-Início Especialidades Projetos Empresas Trajetória Processo Falar comigo
+    <!-- Open Graph para compartilhamento profissional no WhatsApp, Instagram e Google -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="João Paulo Ivo | Content Creator & Videomaker">
+    <meta property="og:description" content="Criatividade sem estratégia é só barulho. Produção de conteúdo de ponta a ponta em Recife e Região Metropolitana.">
+    <meta property="og:locale" content="pt_BR">
 
-Início Especialidades Projetos Empresas Trajetória Processo Falar comigo
-João Paulo Domingos Dantas Ivo
-João Paulo Ivo
-Content Creator • Videomaker • Produção Estratégica
+    <!-- Favicon próprio JPI em SVG embutido -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23030712'/%3E%3Cpolygon points='32,6 55,19 55,45 32,58 9,45 9,19' fill='none' stroke='%2338BDF8' stroke-width='2.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23F8FAFC' font-family='sans-serif' font-weight='800' font-size='20'%3EJPI%3C/text%3E%3C/svg%3E">
 
-Criatividade sem estratégia é só barulho.
-Eu transformo repertório, intenção e timing em conteúdo que prende atenção, gera desejo e move marcas — do roteiro e captação presencial em Recife e Região até a edição e publicação.
-Ver projetos Falar comigo 3D Sensor
-Ponta a ponta
-Roteiro à postagem
-Recife & RM
-Visitas presenciais
-Multi-nicho
-Estética & resultado
-JPI
-João Paulo Ivo
-Selecione sua foto de perfil abaixo — a moldura e as órbitas se adaptam automaticamente a ela.
-Selecionar minha foto
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['Space Grotesk', 'sans-serif'],
+                    },
+                    colors: {
+                        obsidian: '#030712',
+                        navyDeep: '#070D1F',
+                        electric: '#38BDF8',
+                        indigoNeon: '#6366F1',
+                        amberWarm: '#F59E0B',
+                    }
+                }
+            }
+        }
+    </script>
 
-Foto
-REC
-IDEIA
+    <style>
+        :root {
+            --bg-primary: #030712;
+            --accent-blue: #38BDF8;
+            --accent-indigo: #6366F1;
+            --accent-amber: #F59E0B;
+        }
 
-01 / Especialidades
-O que eu crio
-Cada formato nasce com um papel claro dentro do funil da sua marca: atrair, gerar desejo, comunicar ou converter.
+        html, body {
+            background-color: var(--bg-primary);
+            color: #F8FAFC;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
 
-Topo
-Atração & Engajamento
-Memes e trends adaptados à realidade do seu nicho para gerar identificação, alcance orgânico e compartilhamentos.
-Memes • Trends • Retenção
+        /* =========================================================
+           FUNDO ATMOSFÉRICO EM MOVIMENTO SUTIL (TONS DE AZUL ESCURO)
+           ========================================================= */
+        .bg-ambient-stage {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            overflow: hidden;
+            pointer-events: none;
+            background: linear-gradient(180deg, #040B18 0%, #030712 52%, #050C1C 100%);
+        }
 
-Meio
-Desejo & Experiência
-Food porn sensorial, textura, ambientação e estética de espaço que despertam vontade imediata de comprar ou visitar.
-Food Porn • Ambientação
+        .bg-ambient-layer {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(130px);
+            will-change: transform, opacity;
+            opacity: 0.65;
+        }
 
-Fundo
-Comunicação & Campanhas
-Avisos da empresa, novidades, datas sazonais (Black Friday, Natal) e coberturas real-time com narrativa direta e conversão.
-Avisos • Sazonais • Eventos
+        .bg-ambient-layer--1 {
+            width: 75vw;
+            height: 75vw;
+            max-width: 980px;
+            max-height: 980px;
+            top: -28%;
+            left: -18%;
+            background: radial-gradient(circle, rgba(13, 46, 94, 0.34) 0%, rgba(8, 25, 58, 0.16) 52%, transparent 74%);
+            animation: blueDriftA 26s ease-in-out infinite alternate;
+        }
 
-Suporte
-Artes & Identidade
-Peças visuais para promoções, lançamentos, feed, stories e campanhas — mantendo o perfil coerente e vendável.
-Feed • Stories • Campanhas
-02 / Portfólio Selecionado
-Formatos em ação
-Todos os projetos na mesma proporção limpa. Passe o cursor para ativar e clique em qualquer vídeo para assistir completo com a estratégia aplicada.
-Todos (6) Food Porn Sazonais & Campanhas Real-Time & Eventos Memes & Trends
+        .bg-ambient-layer--2 {
+            width: 70vw;
+            height: 70vw;
+            max-width: 900px;
+            max-height: 900px;
+            top: 26%;
+            right: -22%;
+            background: radial-gradient(circle, rgba(16, 42, 92, 0.28) 0%, rgba(10, 24, 56, 0.12) 54%, transparent 76%);
+            animation: blueDriftB 32s ease-in-out infinite alternate;
+        }
 
-Ecossistema de Produção
-Assinaturas PRO a serviço da sua marca
-Invisto nas versões completas das principais ferramentas criativas do mercado para garantir agilidade, acabamento premium e zero limitação técnica.
-PRO
-CapCut Pro
-Edição Avançada & Ritmo
-Liberdade criativa total na ilha de edição: recursos avançados de cor, cortes dinâmicos, transições limpas, tipografia animada e áudio para produzir em qualquer linguagem no timing das tendências.
-PRO
-ChatGPT Pro
-Redação Publicitária
-Apoio estratégico na criação de roteiros, ganchos de retenção, CTAs e legendas publicitárias sob medida — adaptando o tom de voz certo para gerar conversa e conversão em cada postagem.
-Canva
-PRO
-Canva Pro
-Design & Identidade Visual
-Produção ágil de artes com acabamento profissional: avisos, campanhas sazonais, carrosséis e stories pensados para manter a identidade visual da marca coerente e com alto valor percebido.
-PRO
-Gemini Pro
-Direção Visual & Imagens
-Criação de imagens, cenários e peças conceituais sob direção criativa humana — entregando estética realista, natural e personalizada sem aquele aspecto artificial ou robótico.
-03 / Experiência de Mercado
-Marcas que já atendi
-Operação real em diferentes segmentos, sempre com pesquisa contínua de referências e tendências. Clique no espaço da logo para anexar ou atualizar a marca.
+        .bg-ambient-layer--3 {
+            width: 82vw;
+            height: 60vw;
+            max-width: 1040px;
+            max-height: 780px;
+            bottom: -26%;
+            left: 10%;
+            background: radial-gradient(circle, rgba(10, 52, 88, 0.24) 0%, rgba(9, 22, 52, 0.12) 55%, transparent 76%);
+            animation: blueDriftC 36s ease-in-out infinite alternate;
+        }
 
-04 / Minha Trajetória
-Prática de campo antes do diploma
-Meu contato com o audiovisual começou cedo, aos 14 anos, nos bastidores: fazia edições simples e dava suporte de iluminação em gravações externas. Depois do ensino médio, entrei em Arquitetura — base que apurou meu olhar para luz, enquadramento e proporção.
-Aos 18, mergulhei na rotina de agência pela Trila, vivendo na prática o ritmo de entregas e as demandas reais do mercado. A identificação foi imediata: migrei para Produção Publicitária e decidi transformar a criação em carreira.
-Hoje, aos 19 anos, atuo como Content Creator e Videomaker. Uno técnica, repertório visual e leitura de mercado para criar conteúdos que fogem do óbvio — seja explorando novos nichos ou renovando formatos que já domino.
+        @keyframes blueDriftA {
+            0%   { transform: translate3d(0%, 0%, 0) scale(1); opacity: 0.58; }
+            50%  { transform: translate3d(6%, 5%, 0) scale(1.06); opacity: 0.78; }
+            100% { transform: translate3d(2%, 10%, 0) scale(0.98); opacity: 0.62; }
+        }
 
-05 / Como Funciona
-Operação completa em 5 etapas
-Atendimento presencial em Recife e Região Metropolitana: visitas, reuniões de planejamento, captação, edição e manutenção do perfil.
-01
-Reunião & Roteiro
-Leitura do nicho, tendências do momento e planejamento claro do que será gravado.
-02
-Visita & Captação
-Vou até o local com horário marcado, dirigindo cenas, luz, enquadramento e ritmo.
-03
-Edição Ágil
-Cortes dinâmicos, trilha, narrativa e acabamento profissional no timing certo das redes.
-04
-Legenda & CTA
-Copy estratégica, chamada para ação e hashtags pensadas para retenção e descoberta.
-05
-Postagem & Gestão
-Publicação organizada e manutenção contínua para manter o perfil sempre ativo e coerente.
-06 / Contato
-Se a sua marca precisa de conteúdo com presença, pensamento e direção, vamos conversar.
-Atendimento em Recife e Região Metropolitana. Escolha o caminho ideal para o seu momento:
-Para Empresas & Marcas
-Quero elevar o conteúdo do meu negócio
-Visitas, roteiro, gravação, edição, postagem e manutenção do perfil.
-Chamar no WhatsApp →
-Para Agências & Equipes
-Busco um videomaker/creator ágil
-Parceria para captação externa em Recife/RM, edição ágil e demandas criativas.
-Chamar no WhatsApp →
-Montar Briefing Rápido (81) 99525-0214 joaopaulodantas150@gmail.com Copiar e-mail
-JPI | João Paulo Ivo
-Content Creator • Videomaker • Recife/PE
-© João Paulo Domingos Dantas Ivo
-✕
+        @keyframes blueDriftB {
+            0%   { transform: translate3d(0%, 0%, 0) scale(1.02); opacity: 0.52; }
+            50%  { transform: translate3d(-7%, 6%, 0) scale(0.96); opacity: 0.72; }
+            100% { transform: translate3d(-3%, -6%, 0) scale(1.05); opacity: 0.56; }
+        }
 
-Vídeo ainda não conectado nesta prévia
-Anexe o arquivo deste projeto abaixo — ele ficará salvo automaticamente neste navegador mesmo após recarregar a página.
-Anexar e salvar este vídeo
+        @keyframes blueDriftC {
+            0%   { transform: translate3d(0%, 0%, 0) scale(1); opacity: 0.48; }
+            50%  { transform: translate3d(-5%, -6%, 0) scale(1.07); opacity: 0.68; }
+            100% { transform: translate3d(6%, -2%, 0) scale(0.97); opacity: 0.52; }
+        }
 
+        /* =========================================================
+           ESTÉTICA PRINCIPAL, GLASSMORPHISM & BOTÕES
+           ========================================================= */
+        .text-electric-gradient {
+            background: linear-gradient(110deg, #7DD3FC 0%, #38BDF8 48%, #818CF8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
 
-Objetivo
+        .glass-panel {
+            position: relative;
+            background: linear-gradient(160deg, rgba(13, 22, 42, 0.72) 0%, rgba(6, 12, 28, 0.62) 100%);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(148, 163, 184, 0.13);
+            box-shadow: 0 20px 45px -20px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+        }
 
-Conceito
+        .glass-panel:hover {
+            border-color: rgba(56, 189, 248, 0.32);
+            box-shadow: 0 24px 55px -18px rgba(56, 189, 248, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
 
-Estratégia Aplicada
+        .btn-primary {
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.22) 0%, rgba(99, 102, 241, 0.24) 100%);
+            border: 1px solid rgba(56, 189, 248, 0.55);
+            box-shadow: 0 0 24px rgba(56, 189, 248, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+            transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+        }
 
-Ferramentas Utilizadas
-CapCut Pro:
-ChatGPT Pro (Legenda):
-← Anterior Próximo →
-Anexar / Trocar arquivo
-Quero um vídeo nessa linha para minha marca
-✕
-Briefing Rápido
-Vamos planejar seu conteúdo
-Seu nome ou empresa
-Você representa
-                        Empresa / Marca
-                        Agência / Equipe de Marketing
-                        Evento / Projeto Pontual
-                    
-Principal objetivo
-                        Produção completa mensal
-                        Vídeos Food Porn / Ambientação
-                        Memes & Trends para engajamento
-                        Campanha sazonal / Lançamento
-                        Cobertura de evento Real-Time
-                    
-Enviar briefing no WhatsApp →
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            border-color: #7DD3FC;
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.34) 0%, rgba(99, 102, 241, 0.36) 100%);
+            box-shadow: 0 0 32px rgba(56, 189, 248, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+        }
 
+        .btn-secondary {
+            background: rgba(15, 23, 42, 0.65);
+            border: 1px solid rgba(148, 163, 184, 0.24);
+            transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            background: rgba(30, 41, 59, 0.8);
+            border-color: rgba(129, 140, 248, 0.55);
+        }
+
+        /* =========================================================
+           PALCO DO RETRATO + ELEMENTOS HEXAGONAIS EM ÓRBITA
+           ========================================================= */
+        .hero-stage {
+            perspective: 1200px;
+        }
+
+        .hero-parallax {
+            position: relative;
+            transform-style: preserve-3d;
+        }
+
+        .portrait-frame {
+            position: relative;
+            border-radius: 1.85rem;
+            background: radial-gradient(circle at 50% 35%, rgba(14, 30, 62, 0.42) 0%, rgba(3, 7, 18, 0.96) 80%);
+            border: 1px solid rgba(56, 189, 248, 0.24);
+            box-shadow:
+                0 30px 75px -20px rgba(0, 0, 0, 0.92),
+                -18px 0 44px -18px rgba(56, 189, 248, 0.26),
+                18px 0 44px -18px rgba(245, 158, 11, 0.18);
+            transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.38s ease;
+            will-change: transform;
+        }
+
+        .portrait-frame:hover {
+            transform: translateY(-7px) scale(1.012);
+            border-color: rgba(125, 211, 252, 0.5);
+            box-shadow:
+                0 38px 80px -20px rgba(0, 0, 0, 0.95),
+                -20px 0 50px -16px rgba(56, 189, 248, 0.34),
+                20px 0 50px -16px rgba(245, 158, 11, 0.24);
+        }
+
+        .portrait-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 16%;
+            display: block;
+        }
+
+        @keyframes orbitSpin3D {
+            0%   { transform: rotateZ(0deg); }
+            100% { transform: rotateZ(360deg); }
+        }
+
+        @keyframes orbitSpinReverse {
+            0%   { transform: rotateZ(360deg); }
+            100% { transform: rotateZ(0deg); }
+        }
+
+        @keyframes hexFloatA {
+            0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+            50%      { transform: translate3d(6px, -10px, 0) rotate(8deg); }
+        }
+
+        @keyframes hexFloatB {
+            0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+            50%      { transform: translate3d(-8px, 9px, 0) rotate(-10deg); }
+        }
+
+        @keyframes hexFloatC {
+            0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+            50%      { transform: translate3d(5px, 8px, 0) scale(1.06); }
+        }
+
+        @keyframes appFloat {
+            0%, 100% { transform: translateY(0px); }
+            50%      { transform: translateY(-7px); }
+        }
+
+        @keyframes screenPulse {
+            0%, 100% { opacity: 0.16; }
+            40%      { opacity: 0.32; }
+            75%      { opacity: 0.12; }
+        }
+
+        .hex-orbit-cw {
+            animation: orbitSpin3D 38s linear infinite;
+            transform-origin: center;
+        }
+
+        .hex-orbit-ccw {
+            animation: orbitSpinReverse 28s linear infinite;
+            transform-origin: center;
+        }
+
+        .hex-chip {
+            clip-path: polygon(50% 0%, 93.3% 25%, 93.3% 75%, 50% 100%, 6.7% 75%, 6.7% 25%);
+            background: linear-gradient(145deg, rgba(15, 29, 58, 0.86) 0%, rgba(5, 11, 26, 0.78) 100%);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .hex-float-a { animation: hexFloatA 6.5s ease-in-out infinite; }
+        .hex-float-b { animation: hexFloatB 7.8s ease-in-out infinite; }
+        .hex-float-c { animation: hexFloatC 5.8s ease-in-out infinite; }
+        .screen-reflection { animation: screenPulse 3.8s ease-in-out infinite; }
+
+        .pro-app-card {
+            animation: appFloat 6.2s ease-in-out infinite;
+        }
+        .pro-app-card:nth-child(2) { animation-delay: 0.9s; }
+        .pro-app-card:nth-child(3) { animation-delay: 1.8s; }
+        .pro-app-card:nth-child(4) { animation-delay: 2.7s; }
+        .pro-app-card:hover {
+            animation-play-state: paused;
+            transform: translateY(-8px) !important;
+        }
+
+        .pro-badge-seal {
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(99, 102, 241, 0.32));
+            border: 1px solid rgba(125, 211, 252, 0.45);
+            box-shadow: 0 0 14px rgba(56, 189, 248, 0.22);
+        }
+
+        /* =========================================================
+           CARDS DE VÍDEO PADRONIZADOS (4:5) COM EFEITO "DESPERTAR"
+           ========================================================= */
+        .video-card {
+            position: relative;
+            aspect-ratio: 4 / 5;
+            border-radius: 1.25rem;
+            overflow: hidden;
+            background: #060B18;
+            border: 1px solid rgba(148, 163, 184, 0.14);
+            cursor: pointer;
+            transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.42s ease, box-shadow 0.42s ease;
+        }
+
+        .video-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 3;
+            pointer-events: none;
+            opacity: 0;
+            background: radial-gradient(
+                280px circle at var(--mx, 50%) var(--my, 50%),
+                rgba(56, 189, 248, 0.22),
+                rgba(99, 102, 241, 0.08) 45%,
+                transparent 75%
+            );
+            transition: opacity 0.35s ease;
+        }
+
+        .video-card::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 14%;
+            right: 14%;
+            height: 1px;
+            z-index: 4;
+            background: linear-gradient(90deg, transparent, rgba(125, 211, 252, 0.9), transparent);
+            opacity: 0;
+            transform: scaleX(0.45);
+            transition: opacity 0.4s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .video-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(56, 189, 248, 0.46);
+            box-shadow: 0 24px 54px -20px rgba(56, 189, 248, 0.24), 0 0 0 1px rgba(56, 189, 248, 0.14);
+        }
+
+        .video-card:hover::before { opacity: 1; }
+        .video-card:hover::after { opacity: 1; transform: scaleX(1); }
+
+        .video-card .card-media {
+            filter: brightness(0.74) saturate(0.88);
+            transform: scale(1.01);
+            transition: filter 0.45s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .video-card:hover .card-media {
+            filter: brightness(1.04) saturate(1.06);
+            transform: scale(1.045);
+        }
+
+        .video-card .play-ring {
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, background 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .video-card:hover .play-ring {
+            transform: scale(1.08);
+            border-color: rgba(125, 211, 252, 0.85);
+            background: rgba(56, 189, 248, 0.24);
+            box-shadow: 0 0 28px rgba(56, 189, 248, 0.42);
+        }
+
+        .story-video-stage {
+            position: relative;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.42s ease;
+            will-change: transform;
+        }
+
+        .story-video-stage::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            pointer-events: none;
+            opacity: 0;
+            background: radial-gradient(
+                280px circle at var(--mx, 50%) var(--my, 50%),
+                rgba(56, 189, 248, 0.2),
+                rgba(99, 102, 241, 0.06) 45%,
+                transparent 75%
+            );
+            transition: opacity 0.35s ease;
+        }
+
+        .story-video-stage:hover {
+            transform: translateY(-6px) scale(1.012);
+            box-shadow: 0 26px 60px -18px rgba(56, 189, 248, 0.26);
+        }
+
+        .story-video-stage:hover::before { opacity: 1; }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        body.animations-paused *,
+        body.animations-paused *::before,
+        body.animations-paused *::after {
+            animation-play-state: paused !important;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans selection:bg-sky-500/30 selection:text-sky-200">
+
+    <!-- Fundo atmosférico em movimento sutil (tons de azul escuro) -->
+    <div class="bg-ambient-stage" aria-hidden="true">
+        <div class="bg-ambient-layer bg-ambient-layer--1"></div>
+        <div class="bg-ambient-layer bg-ambient-layer--2"></div>
+        <div class="bg-ambient-layer bg-ambient-layer--3"></div>
+    </div>
+
+    <!-- =========================================================
+         HEADER / NAVEGAÇÃO
+         ========================================================= -->
+    <header class="fixed top-0 inset-x-0 z-40 border-b border-white/5 bg-[#030712]/75 backdrop-blur-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+            <a href="#inicio" class="flex items-center gap-3 group">
+                <span class="relative flex items-center justify-center w-9 h-9">
+                    <svg class="w-9 h-9 text-sky-400/80 group-hover:text-sky-300 transition-colors" viewBox="0 0 40 40" fill="none">
+                        <polygon points="20,2 36,11 36,29 20,38 4,29 4,11" stroke="currentColor" stroke-width="1.5" fill="rgba(56,189,248,0.08)"/>
+                    </svg>
+                    <span class="absolute font-display font-extrabold text-[11px] tracking-wider text-white">JPI</span>
+                </span>
+                <span class="h-4 w-px bg-slate-700/80"></span>
+                <span class="font-display font-semibold text-sm sm:text-base text-slate-100 tracking-tight">João Paulo Ivo</span>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-1 text-sm text-slate-300">
+                <a href="#inicio" class="px-3.5 py-2 rounded-full hover:text-white hover:bg-white/5 transition">Início</a>
+                <a href="#especialidades" class="px-3.5 py-2 rounded-full hover:text-white hover:bg-white/5 transition">Especialidades</a>
+                <a href="#projetos" class="px-3.5 py-2 rounded-full hover:text-white hover:bg-white/5 transition">Projetos</a>
+                <a href="#empresas" class="px-3.5 py-2 rounded-full hover:text-white hover:bg-white/5 transition">Empresas</a>
+                <a href="#trajetoria" class="px-3.5 py-2 rounded-full hover:text-white hover:bg-white/5 transition">Trajetória</a>
+                <a href="#processo" class="px-3.5 py-2 rounded-full hover:text-white hover:bg-white/5 transition">Processo</a>
+                <a href="#contato" class="ml-2 px-4 py-2 rounded-full btn-primary text-sky-100 font-medium">Falar comigo</a>
+            </nav>
+
+            <div class="flex items-center gap-2">
+                <button id="toggle-motion" type="button" title="Pausar ou ativar animações" class="p-2.5 rounded-full border border-white/10 bg-white/5 text-slate-300 hover:text-sky-300 hover:border-sky-400/40 transition">
+                    <svg id="motion-icon-on" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                    </svg>
+                    <svg id="motion-icon-off" class="w-4 h-4 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M10 9v6m4-6v6m7-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </button>
+
+                <button id="mobile-menu-btn" type="button" aria-label="Abrir menu" class="md:hidden p-2.5 rounded-full border border-white/10 bg-white/5 text-slate-200">
+                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-[#040917]/95 backdrop-blur-xl px-5 py-4 space-y-1.5">
+            <a href="#inicio" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-200 hover:bg-white/5">Início</a>
+            <a href="#especialidades" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-200 hover:bg-white/5">Especialidades</a>
+            <a href="#projetos" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-200 hover:bg-white/5">Projetos</a>
+            <a href="#empresas" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-200 hover:bg-white/5">Empresas</a>
+            <a href="#trajetoria" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-200 hover:bg-white/5">Trajetória</a>
+            <a href="#processo" class="mobile-link block px-4 py-2.5 rounded-xl text-slate-200 hover:bg-white/5">Processo</a>
+            <a href="#contato" class="mobile-link block px-4 py-2.5 rounded-xl btn-primary text-center text-sky-100 font-medium mt-2">Falar comigo</a>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+
+        <!-- =========================================================
+             HERO SECTION — FOTO EM DESTAQUE + ÓRBITA HEXAGONAL
+             ========================================================= -->
+        <section id="inicio" class="min-h-screen pt-28 pb-16 sm:pt-32 sm:pb-24 flex items-center">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+
+                    <!-- Coluna Esquerda: Posicionamento Estratégico -->
+                    <div class="lg:col-span-6 space-y-6 order-2 lg:order-1">
+                        <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-sky-400/25 bg-sky-500/10 text-[11px] sm:text-xs font-mono uppercase tracking-[0.2em] text-sky-300">
+                            <span class="w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse"></span>
+                            João Paulo Domingos Dantas Ivo
+                        </div>
+
+                        <div class="space-y-3">
+                            <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.05] text-white">
+                                João Paulo <span class="text-electric-gradient">Ivo</span>
+                            </h1>
+                            <p class="text-sm sm:text-base font-mono text-slate-400 tracking-wide">
+                                Content Creator <span class="text-sky-400 mx-1.5">•</span> Videomaker <span class="text-sky-400 mx-1.5">•</span> Produção Estratégica
+                            </p>
+                        </div>
+
+                        <div class="h-px w-20 bg-gradient-to-r from-sky-400 to-indigo-500"></div>
+
+                        <div class="space-y-3 max-w-xl">
+                            <p class="font-display font-semibold text-xl sm:text-2xl text-slate-100 leading-snug">
+                                Criatividade sem estratégia é só barulho.
+                            </p>
+                            <p class="text-slate-300 text-base sm:text-lg leading-relaxed font-light">
+                                Eu transformo repertório, intenção e timing em conteúdo que prende atenção, gera desejo e move marcas — do roteiro e captação presencial em Recife e Região até a edição e publicação.
+                            </p>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                            <a href="#projetos" class="btn-primary px-6 py-3.5 rounded-full font-display font-semibold text-sm sm:text-base text-white inline-flex items-center gap-2.5">
+                                <span>Ver projetos</span>
+                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                                </svg>
+                            </a>
+                            <a href="#contato" class="btn-secondary px-6 py-3.5 rounded-full font-display font-semibold text-sm sm:text-base text-slate-200 inline-flex items-center gap-2.5">
+                                <span>Falar comigo</span>
+                                <svg class="w-4 h-4 text-sky-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z"/>
+                                </svg>
+                            </a>
+                            <button id="gyro-btn" type="button" class="sm:hidden px-4 py-3 rounded-full border border-white/10 bg-white/5 text-xs text-slate-300 inline-flex items-center gap-1.5">
+                                <span>3D Sensor</span>
+                            </button>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 pt-4 max-w-lg border-t border-white/10">
+                            <div>
+                                <p class="font-display font-bold text-lg sm:text-xl text-white">Ponta a ponta</p>
+                                <p class="text-xs text-slate-400">Roteiro à postagem</p>
+                            </div>
+                            <div>
+                                <p class="font-display font-bold text-lg sm:text-xl text-sky-300">Recife & RM</p>
+                                <p class="text-xs text-slate-400">Visitas presenciais</p>
+                            </div>
+                            <div>
+                                <p class="font-display font-bold text-lg sm:text-xl text-white">Multi-nicho</p>
+                                <p class="text-xs text-slate-400">Estética & resultado</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Coluna Direita: Foto em Destaque + Órbitas -->
+                    <div class="lg:col-span-6 order-1 lg:order-2 flex justify-center">
+                        <div class="hero-stage relative w-full max-w-[430px] sm:max-w-[510px] lg:max-w-[560px] py-6 px-5 sm:px-8">
+                            <div id="hero-parallax" class="hero-parallax relative">
+
+                                <!-- Órbita Hexagonal Traseira -->
+                                <svg id="hero-orbit-back" class="pointer-events-none absolute -inset-7 sm:-inset-11 w-[calc(100%+3.5rem)] sm:w-[calc(100%+5.5rem)] h-[calc(100%+3.5rem)] sm:h-[calc(100%+5.5rem)] z-0 opacity-85" viewBox="0 0 540 620" preserveAspectRatio="none" fill="none" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="hexGradBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.8"/>
+                                            <stop offset="50%" stop-color="#6366F1" stop-opacity="0.32"/>
+                                            <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.55"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <g class="hex-orbit-cw">
+                                        <polygon points="270,22 504,160 504,460 270,598 36,460 36,160" stroke="url(#hexGradBlue)" stroke-width="1.4" stroke-dasharray="12 8"/>
+                                        <circle cx="270" cy="22" r="4.5" fill="#38BDF8"/>
+                                        <circle cx="504" cy="460" r="4" fill="#F59E0B"/>
+                                        <circle cx="36" cy="460" r="4" fill="#818CF8"/>
+                                    </g>
+                                </svg>
+
+                                <!-- Moldura Principal do Retrato -->
+                                <div id="portrait-frame" class="portrait-frame relative z-10 w-full overflow-hidden" style="aspect-ratio: 4 / 5;">
+                                    <img
+                                        id="hero-portrait-img"
+                                        src="watermarked_img_15164444592270593888.jpg"
+                                        alt="João Paulo Ivo trabalhando no setup com MacBook e iPad"
+                                        class="portrait-img"
+                                    />
+
+                                    <div id="hero-portrait-fallback" class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-[#081226] to-[#030712]">
+                                        <svg class="w-16 h-16 text-sky-400/70 mb-4" viewBox="0 0 64 64" fill="none">
+                                            <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="currentColor" stroke-width="1.5" fill="rgba(56,189,248,0.08)"/>
+                                            <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#E0F2FE" font-family="Plus Jakarta Sans" font-weight="700" font-size="16">JPI</text>
+                                        </svg>
+                                        <p class="font-display font-semibold text-white text-base mb-1">João Paulo Ivo</p>
+                                        <p class="text-xs text-slate-400 max-w-xs mb-4">Selecione sua foto de perfil abaixo — a moldura e as órbitas se adaptam automaticamente a ela.</p>
+                                        <label for="hero-photo-input" class="cursor-pointer btn-primary px-4 py-2 rounded-full text-xs font-medium text-sky-100">
+                                            Selecionar minha foto
+                                        </label>
+                                    </div>
+
+                                    <div class="pointer-events-none absolute inset-0" style="background:
+                                        radial-gradient(65% 55% at 0% 45%, rgba(56, 189, 248, 0.16) 0%, transparent 65%),
+                                        radial-gradient(55% 50% at 100% 35%, rgba(245, 158, 11, 0.14) 0%, transparent 62%),
+                                        linear-gradient(180deg, rgba(3, 7, 18, 0.08) 0%, transparent 25%, transparent 74%, rgba(3, 7, 18, 0.86) 100%);
+                                    "></div>
+
+                                    <div class="pointer-events-none screen-reflection absolute bottom-10 left-4 w-44 h-28 rounded-full bg-sky-400/20 blur-2xl"></div>
+
+                                    <label for="hero-photo-input" title="Trocar foto de perfil" class="cursor-pointer absolute top-3.5 right-3.5 z-30 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-950/70 hover:bg-slate-900/95 border border-white/15 hover:border-sky-400/50 text-[11px] text-slate-200 hover:text-white backdrop-blur-md transition opacity-80 hover:opacity-100">
+                                        <svg class="w-3.5 h-3.5 text-sky-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5"/>
+                                        </svg>
+                                        <span>Foto</span>
+                                    </label>
+                                    <input id="hero-photo-input" type="file" accept="image/*" class="hidden">
+                                </div>
+
+                                <!-- Órbita Hexagonal Frontal -->
+                                <svg id="hero-orbit-front" class="pointer-events-none absolute -inset-3 sm:-inset-5 w-[calc(100%+1.5rem)] sm:w-[calc(100%+2.5rem)] h-[calc(100%+1.5rem)] sm:h-[calc(100%+2.5rem)] z-20" viewBox="0 0 540 620" preserveAspectRatio="none" fill="none" aria-hidden="true">
+                                    <g class="hex-orbit-ccw" opacity="0.78">
+                                        <polygon points="270,56 474,174 474,446 270,564 66,446 66,174" stroke="rgba(56,189,248,0.3)" stroke-width="1.1"/>
+                                        <path d="M 270,56 L 348,101" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/>
+                                        <path d="M 474,446 L 396,491" stroke="#F59E0B" stroke-width="2.2" stroke-linecap="round"/>
+                                        <circle cx="66" cy="174" r="3.5" fill="#7DD3FC"/>
+                                        <circle cx="474" cy="174" r="3" fill="#818CF8"/>
+                                    </g>
+                                </svg>
+
+                                <!-- Hexágonos Flutuantes -->
+                                <div class="pointer-events-none hex-float-a absolute -top-2 -left-2 sm:-left-5 z-30">
+                                    <div class="p-[1px] hex-chip" style="background: linear-gradient(135deg, rgba(56,189,248,0.8), rgba(99,102,241,0.3));">
+                                        <div class="hex-chip w-14 h-16 sm:w-16 sm:h-[72px] flex flex-col items-center justify-center text-sky-300">
+                                            <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="currentColor" viewBox="0 0 24 24">
+                                                <path d="M8 5v14l11-7z"/>
+                                            </svg>
+                                            <span class="text-[9px] font-mono tracking-wider uppercase text-slate-300 mt-0.5">REC</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="pointer-events-none hex-float-b absolute top-1/3 -right-3 sm:-right-6 z-30">
+                                    <div class="p-[1px] hex-chip" style="background: linear-gradient(135deg, rgba(245,158,11,0.75), rgba(56,189,248,0.4));">
+                                        <div class="hex-chip w-12 h-14 sm:w-14 sm:h-16 flex flex-col items-center justify-center text-amber-300">
+                                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                                <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09z"/>
+                                            </svg>
+                                            <span class="text-[8px] font-mono uppercase text-slate-200 mt-0.5">IDEIA</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="pointer-events-none hex-float-c absolute bottom-16 -left-3 sm:-left-6 z-30">
+                                    <div class="p-[1px] hex-chip" style="background: linear-gradient(135deg, rgba(129,140,248,0.75), rgba(56,189,248,0.4));">
+                                        <div class="hex-chip w-11 h-12 sm:w-12 sm:h-14 flex items-center justify-center text-indigo-300">
+                                            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"/>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             01 / ESPECIALIDADES — 4 PILARES POR OBJETIVO DE FUNIL
+             ========================================================= -->
+        <section id="especialidades" class="py-20 sm:py-28">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+                    <div>
+                        <p class="font-mono text-xs tracking-[0.22em] uppercase text-sky-400 mb-2">01 / Especialidades</p>
+                        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white">
+                            O que eu <span class="text-electric-gradient">crio</span>
+                        </h2>
+                    </div>
+                    <p class="text-slate-400 text-sm sm:text-base max-w-md md:border-l md:border-sky-500/30 md:pl-5">
+                        Cada formato nasce com um papel claro dentro do funil da sua marca: atrair, gerar desejo, comunicar ou converter.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between reveal">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-11 h-11 rounded-xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-300">
+                                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.182 15.182a4.5 4.5 0 01-6.364 0M21 12a9 9 0 11-18 0 9 9 0 0118 0zM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75zm-.375 0h.008v.015h-.008V9.75zm5.625 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75zm-.375 0h.008v.015h-.008V9.75z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-[11px] font-mono uppercase tracking-wider text-sky-300/80 px-2.5 py-1 rounded-full bg-sky-500/10 border border-sky-400/20">Topo</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-white mb-2">Atração & Engajamento</h3>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Memes e trends adaptados à realidade do seu nicho para gerar identificação, alcance orgânico e compartilhamentos.
+                            </p>
+                        </div>
+                        <p class="mt-5 pt-4 border-t border-white/5 text-xs font-mono text-slate-400">Memes • Trends • Retenção</p>
+                    </div>
+
+                    <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between reveal">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-11 h-11 rounded-xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-300">
+                                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-[11px] font-mono uppercase tracking-wider text-amber-300/90 px-2.5 py-1 rounded-full bg-amber-500/10 border border-amber-400/20">Meio</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-white mb-2">Desejo & Experiência</h3>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Food porn sensorial, textura, ambientação e estética de espaço que despertam vontade imediata de comprar ou visitar.
+                            </p>
+                        </div>
+                        <p class="mt-5 pt-4 border-t border-white/5 text-xs font-mono text-slate-400">Food Porn • Ambientação</p>
+                    </div>
+
+                    <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between reveal">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-11 h-11 rounded-xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center text-indigo-300">
+                                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M10.34 15.84c-.688-.06-1.386-.09-2.09-.09H7.5a4.5 4.5 0 110-9h.75c.704 0 1.402-.03 2.09-.09m0 9.18c.253.962.584 1.892.985 2.783.247.55.06 1.21-.463 1.511l-.657.38c-.551.318-1.26.117-1.527-.461a20.845 20.845 0 01-1.44-4.282m3.102.069a18.03 18.03 0 01-.59-4.59c0-1.586.205-3.124.59-4.59m0 9.18a23.848 23.848 0 018.835 2.535M10.34 6.66a23.847 23.847 0 008.835-2.535"/>
+                                    </svg>
+                                </div>
+                                <span class="text-[11px] font-mono uppercase tracking-wider text-indigo-300/90 px-2.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-400/20">Fundo</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-white mb-2">Comunicação & Campanhas</h3>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Avisos da empresa, novidades, datas sazonais (Black Friday, Natal) e coberturas real-time com narrativa direta e conversão.
+                            </p>
+                        </div>
+                        <p class="mt-5 pt-4 border-t border-white/5 text-xs font-mono text-slate-400">Avisos • Sazonais • Eventos</p>
+                    </div>
+
+                    <div class="glass-panel rounded-2xl p-6 flex flex-col justify-between reveal">
+                        <div>
+                            <div class="flex items-center justify-between mb-5">
+                                <div class="w-11 h-11 rounded-xl bg-cyan-500/15 border border-cyan-400/30 flex items-center justify-center text-cyan-300">
+                                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M6.429 9.75L2.25 12l4.179 2.25m0-4.5l5.571 3 5.571-3m-11.142 0L2.25 7.5 12 2.25l9.75 5.25-4.179 2.25m0 0L21.75 12l-4.179 2.25m0 0l4.179 2.25L12 21.75 2.25 16.5l4.179-2.25m11.142 0l-5.571 3-5.571-3"/>
+                                    </svg>
+                                </div>
+                                <span class="text-[11px] font-mono uppercase tracking-wider text-cyan-300/90 px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/20">Suporte</span>
+                            </div>
+                            <h3 class="font-display font-bold text-lg text-white mb-2">Artes & Identidade</h3>
+                            <p class="text-sm text-slate-300 leading-relaxed">
+                                Peças visuais para promoções, lançamentos, feed, stories e campanhas — mantendo o perfil coerente e vendável.
+                            </p>
+                        </div>
+                        <p class="mt-5 pt-4 border-t border-white/5 text-xs font-mono text-slate-400">Feed • Stories • Campanhas</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             02 / PROJETOS EM DESTAQUE (6 VÍDEOS EM GRADE 4:5 UNIFORME)
+             ========================================================= -->
+        <section id="projetos" class="py-20 sm:py-28">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8 reveal">
+                    <div>
+                        <p class="font-mono text-xs tracking-[0.22em] uppercase text-sky-400 mb-2">02 / Portfólio Selecionado</p>
+                        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white">
+                            Formatos em <span class="text-electric-gradient">ação</span>
+                        </h2>
+                    </div>
+                    <p class="text-slate-400 text-sm sm:text-base max-w-md lg:border-l lg:border-sky-500/30 lg:pl-5">
+                        Todos os projetos na mesma proporção limpa. Passe o cursor para ativar e clique em qualquer vídeo para assistir completo com a estratégia aplicada.
+                    </p>
+                </div>
+
+                <!-- Filtros Minimalistas -->
+                <div id="filter-bar" class="flex flex-wrap gap-2 mb-10 reveal">
+                    <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-medium border border-sky-400/60 bg-sky-500/20 text-white transition">Todos (6)</button>
+                    <button type="button" data-filter="food" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium border border-white/10 bg-white/5 text-slate-300 hover:text-white hover:border-sky-400/40 transition">Food Porn</button>
+                    <button type="button" data-filter="sazonal" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium border border-white/10 bg-white/5 text-slate-300 hover:text-white hover:border-sky-400/40 transition">Sazonais & Campanhas</button>
+                    <button type="button" data-filter="realtime" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium border border-white/10 bg-white/5 text-slate-300 hover:text-white hover:border-sky-400/40 transition">Real-Time & Eventos</button>
+                    <button type="button" data-filter="meme" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium border border-white/10 bg-white/5 text-slate-300 hover:text-white hover:border-sky-400/40 transition">Memes & Trends</button>
+                </div>
+
+                <!-- Grade Uniforme 4:5 -->
+                <div id="video-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+                <!-- =========================================================
+                     ECOSSISTEMA PRO — FERRAMENTAS ASSINADAS FLUTUANDO
+                     ========================================================= -->
+                <div class="mt-20 pt-14 border-t border-white/10 reveal">
+                    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                        <div>
+                            <p class="font-mono text-xs tracking-[0.22em] uppercase text-sky-400 mb-2">Ecossistema de Produção</p>
+                            <h3 class="font-display font-bold text-2xl sm:text-3xl text-white">
+                                Assinaturas <span class="text-electric-gradient">PRO</span> a serviço da sua marca
+                            </h3>
+                        </div>
+                        <p class="text-slate-400 text-xs sm:text-sm max-w-md md:border-l md:border-sky-500/30 md:pl-4">
+                            Invisto nas versões completas das principais ferramentas criativas do mercado para garantir agilidade, acabamento premium e zero limitação técnica.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+                        <!-- App 1: CapCut Pro -->
+                        <div class="pro-app-card glass-panel rounded-3xl p-6 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-start justify-between mb-5">
+                                    <div class="relative w-14 h-14 rounded-2xl bg-white border border-white/25 shadow-lg overflow-hidden flex items-center justify-center p-1.5">
+                                        <svg class="w-10 h-10" viewBox="0 0 64 64" fill="none" aria-label="Logo CapCut Pro">
+                                            <path d="M46 21.5V19C46 15.6863 43.3137 13 40 13H17C13.6863 13 11 15.6863 11 19V22.5L53 45" stroke="#090D16" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            <path d="M46 42.5V45C46 48.3137 43.3137 51 40 51H17C13.6863 51 11 48.3137 11 45V41.5L53 19" stroke="#090D16" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                    <span class="pro-badge-seal inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider text-sky-200">
+                                        <svg class="w-3 h-3 text-sky-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd"/></svg>
+                                        PRO
+                                    </span>
+                                </div>
+                                <h4 class="font-display font-bold text-lg text-white mb-1.5">CapCut Pro</h4>
+                                <p class="text-[11px] font-mono uppercase tracking-wider text-sky-400 mb-2.5">Edição Avançada & Ritmo</p>
+                                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                    Liberdade criativa total na ilha de edição: recursos avançados de cor, cortes dinâmicos, transições limpas, tipografia animada e áudio para produzir em qualquer linguagem no timing das tendências.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- App 2: ChatGPT Pro -->
+                        <div class="pro-app-card glass-panel rounded-3xl p-6 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-start justify-between mb-5">
+                                    <div class="relative w-14 h-14 rounded-2xl bg-white border border-white/25 shadow-lg overflow-hidden flex items-center justify-center p-2">
+                                        <svg class="w-9 h-9" viewBox="0 0 24 24" fill="#090D16" aria-label="Logo ChatGPT Pro">
+                                            <path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/>
+                                        </svg>
+                                    </div>
+                                    <span class="pro-badge-seal inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider text-emerald-200">
+                                        <svg class="w-3 h-3 text-emerald-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd"/></svg>
+                                        PRO
+                                    </span>
+                                </div>
+                                <h4 class="font-display font-bold text-lg text-white mb-1.5">ChatGPT Pro</h4>
+                                <p class="text-[11px] font-mono uppercase tracking-wider text-emerald-300 mb-2.5">Redação Publicitária</p>
+                                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                    Apoio estratégico na criação de roteiros, ganchos de retenção, CTAs e legendas publicitárias sob medida — adaptando o tom de voz certo para gerar conversa e conversão em cada postagem.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- App 3: Canva Pro -->
+                        <div class="pro-app-card glass-panel rounded-3xl p-6 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-start justify-between mb-5">
+                                    <div class="relative w-14 h-14 rounded-2xl border border-cyan-300/35 shadow-lg overflow-hidden flex items-center justify-center" style="background: linear-gradient(135deg, #00C4CC 0%, #2B72F3 54%, #7D2AE8 100%);">
+                                        <svg class="w-full h-full" viewBox="0 0 64 64" aria-label="Logo Canva Pro">
+                                            <text x="50%" y="55%" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-family="'Brush Script MT', 'Segoe Script', Georgia, serif" font-style="italic" font-weight="700" font-size="20" letter-spacing="-0.5">Canva</text>
+                                        </svg>
+                                    </div>
+                                    <span class="pro-badge-seal inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider text-cyan-200">
+                                        <svg class="w-3 h-3 text-cyan-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd"/></svg>
+                                        PRO
+                                    </span>
+                                </div>
+                                <h4 class="font-display font-bold text-lg text-white mb-1.5">Canva Pro</h4>
+                                <p class="text-[11px] font-mono uppercase tracking-wider text-cyan-300 mb-2.5">Design & Identidade Visual</p>
+                                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                    Produção ágil de artes com acabamento profissional: avisos, campanhas sazonais, carrosséis e stories pensados para manter a identidade visual da marca coerente e com alto valor percebido.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- App 4: Gemini Pro -->
+                        <div class="pro-app-card glass-panel rounded-3xl p-6 flex flex-col justify-between">
+                            <div>
+                                <div class="flex items-start justify-between mb-5">
+                                    <div class="relative w-14 h-14 rounded-2xl bg-white border border-white/25 shadow-lg overflow-hidden flex items-center justify-center p-1.5">
+                                        <svg class="w-10 h-10" viewBox="0 0 64 64" fill="none" aria-label="Logo Gemini Pro">
+                                            <defs>
+                                                <clipPath id="geminiStarClip">
+                                                    <path d="M32 4C34.4 19.8 44.2 29.6 60 32C44.2 34.4 34.4 44.2 32 60C29.6 44.2 19.8 34.4 4 32C19.8 29.6 29.6 19.8 32 4Z"/>
+                                                </clipPath>
+                                                <radialGradient id="gemRed" cx="44%" cy="14%" r="48%">
+                                                    <stop offset="0%" stop-color="#EA4335"/>
+                                                    <stop offset="100%" stop-color="#EA4335" stop-opacity="0"/>
+                                                </radialGradient>
+                                                <radialGradient id="gemYellow" cx="14%" cy="50%" r="46%">
+                                                    <stop offset="0%" stop-color="#FBBC05"/>
+                                                    <stop offset="100%" stop-color="#FBBC05" stop-opacity="0"/>
+                                                </radialGradient>
+                                                <radialGradient id="gemGreen" cx="38%" cy="86%" r="50%">
+                                                    <stop offset="0%" stop-color="#34A853"/>
+                                                    <stop offset="100%" stop-color="#34A853" stop-opacity="0"/>
+                                                </radialGradient>
+                                            </defs>
+                                            <g clip-path="url(#geminiStarClip)">
+                                                <rect width="64" height="64" fill="#2F80ED"/>
+                                                <rect width="64" height="64" fill="url(#gemRed)"/>
+                                                <rect width="64" height="64" fill="url(#gemYellow)"/>
+                                                <rect width="64" height="64" fill="url(#gemGreen)"/>
+                                            </g>
+                                        </svg>
+                                    </div>
+                                    <span class="pro-badge-seal inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-mono font-semibold uppercase tracking-wider text-indigo-200">
+                                        <svg class="w-3 h-3 text-indigo-300" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.857-9.809a.75.75 0 00-1.214-.882l-3.483 4.79-1.88-1.88a.75.75 0 10-1.06 1.061l2.5 2.5a.75.75 0 001.137-.089l4-5.5z" clip-rule="evenodd"/></svg>
+                                        PRO
+                                    </span>
+                                </div>
+                                <h4 class="font-display font-bold text-lg text-white mb-1.5">Gemini Pro</h4>
+                                <p class="text-[11px] font-mono uppercase tracking-wider text-indigo-300 mb-2.5">Direção Visual & Imagens</p>
+                                <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                                    Criação de imagens, cenários e peças conceituais sob direção criativa humana — entregando estética realista, natural e personalizada sem aquele aspecto artificial ou robótico.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             03 / EMPRESAS EM QUE JÁ ATUEI (COM LOGOS)
+             ========================================================= -->
+        <section id="empresas" class="py-20 sm:py-28">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+                    <div>
+                        <p class="font-mono text-xs tracking-[0.22em] uppercase text-sky-400 mb-2">03 / Experiência de Mercado</p>
+                        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white">
+                            Marcas que já <span class="text-electric-gradient">atendi</span>
+                        </h2>
+                    </div>
+                    <p class="text-slate-400 text-sm sm:text-base max-w-md md:border-l md:border-sky-500/30 md:pl-5">
+                        Operação real em diferentes segmentos, sempre com pesquisa contínua de referências e tendências.
+                    </p>
+                </div>
+
+                <!-- Grid das 6 empresas -->
+                <div id="companies-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             04 / MINHA TRAJETÓRIA (TEXTO + VÍDEO DE APRESENTAÇÃO AO LADO)
+             ========================================================= -->
+        <section id="trajetoria" class="py-20 sm:py-28">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                    <div class="lg:col-span-7 glass-panel rounded-3xl p-7 sm:p-10 reveal flex flex-col justify-center">
+                        <p class="font-mono text-xs tracking-[0.22em] uppercase text-sky-400 mb-3">04 / Minha Trajetória</p>
+                        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mb-6">
+                            Prática de campo antes do <span class="text-electric-gradient">diploma</span>
+                        </h2>
+
+                        <div class="space-y-4 text-slate-300 text-sm sm:text-base leading-relaxed">
+                            <p>
+                                Meu contato com o audiovisual começou cedo, aos 14 anos, nos bastidores: fazia edições simples e dava suporte de iluminação em gravações externas. Depois do ensino médio, entrei em Arquitetura — base que apurou meu olhar para luz, enquadramento e proporção.
+                            </p>
+                            <p>
+                                Aos 18, mergulhei na rotina de agência pela <strong class="text-white font-semibold">Trila</strong>, vivendo na prática o ritmo de entregas e as demandas reais do mercado. A identificação foi imediata: migrei para <strong class="text-white font-semibold">Produção Publicitária</strong> e decidi transformar a criação em carreira.
+                            </p>
+                            <p>
+                                Hoje, aos 19 anos, atuo como <strong class="text-white font-semibold">Content Creator e Videomaker</strong>. Uno técnica, repertório visual e leitura de mercado para criar conteúdos que fogem do óbvio — seja explorando novos nichos ou renovando formatos que já domino.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Vídeo ao lado do texto (arquivo: video-trajetoria.mp4.mov) -->
+                    <div class="lg:col-span-5 reveal flex items-stretch">
+                        <div id="story-video-stage" class="story-video-stage group w-full min-h-[360px] sm:min-h-[440px] flex items-center justify-center bg-slate-950/35">
+                            <input id="story-video-input" type="file" accept="video/*" class="hidden">
+
+                            <video id="story-video-player" src="video-trajetoria.mp4.mov" class="w-full h-full object-cover" controls playsinline preload="metadata"></video>
+
+                            <label id="story-video-placeholder" for="story-video-input" aria-label="Anexar vídeo" class="hidden cursor-pointer w-full h-full flex items-center justify-center transition-opacity duration-300">
+                                <span class="w-16 h-16 rounded-full bg-white/[0.04] group-hover:bg-sky-500/20 flex items-center justify-center text-slate-300 group-hover:text-sky-300 transition-all duration-300 group-hover:scale-110">
+                                    <svg class="w-7 h-7 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                </span>
+                            </label>
+
+                            <label id="story-video-swap" for="story-video-input" title="Trocar vídeo" aria-label="Trocar vídeo" class="flex cursor-pointer absolute top-3.5 right-3.5 z-20 w-9 h-9 rounded-full bg-slate-950/65 hover:bg-slate-900/90 text-slate-200 hover:text-sky-300 backdrop-blur-md items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                                <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5"/>
+                                </svg>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             05 / PROCESSO DE PONTA A PONTA (RECIFE & REGIÃO)
+             ========================================================= -->
+        <section id="processo" class="py-20 sm:py-28">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal">
+                    <div>
+                        <p class="font-mono text-xs tracking-[0.22em] uppercase text-sky-400 mb-2">05 / Como Funciona</p>
+                        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white">
+                            Operação completa em <span class="text-electric-gradient">5 etapas</span>
+                        </h2>
+                    </div>
+                    <p class="text-slate-400 text-sm sm:text-base max-w-md md:border-l md:border-sky-500/30 md:pl-5">
+                        Atendimento presencial em Recife e Região Metropolitana: visitas, reuniões de planejamento, captação, edição e manutenção do perfil.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                    <div class="glass-panel rounded-2xl p-5 reveal">
+                        <span class="font-mono text-xs text-sky-400">01</span>
+                        <h3 class="font-display font-bold text-base text-white mt-2 mb-1.5">Reunião & Roteiro</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Leitura do nicho, tendências do momento e planejamento claro do que será gravado.</p>
+                    </div>
+                    <div class="glass-panel rounded-2xl p-5 reveal">
+                        <span class="font-mono text-xs text-sky-400">02</span>
+                        <h3 class="font-display font-bold text-base text-white mt-2 mb-1.5">Visita & Captação</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Vou até o local com horário marcado, dirigindo cenas, luz, enquadramento e ritmo.</p>
+                    </div>
+                    <div class="glass-panel rounded-2xl p-5 reveal">
+                        <span class="font-mono text-xs text-sky-400">03</span>
+                        <h3 class="font-display font-bold text-base text-white mt-2 mb-1.5">Edição Ágil</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Cortes dinâmicos, trilha, narrativa e acabamento profissional no timing certo das redes.</p>
+                    </div>
+                    <div class="glass-panel rounded-2xl p-5 reveal">
+                        <span class="font-mono text-xs text-sky-400">04</span>
+                        <h3 class="font-display font-bold text-base text-white mt-2 mb-1.5">Legenda & CTA</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Copy estratégica, chamada para ação e hashtags pensadas para retenção e descoberta.</p>
+                    </div>
+                    <div class="glass-panel rounded-2xl p-5 reveal">
+                        <span class="font-mono text-xs text-sky-400">05</span>
+                        <h3 class="font-display font-bold text-base text-white mt-2 mb-1.5">Postagem & Gestão</h3>
+                        <p class="text-xs text-slate-400 leading-relaxed">Publicação organizada e manutenção contínua para manter o perfil sempre ativo e coerente.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             06 / CONTATO INTELIGENTE (EMPRESAS & AGÊNCIAS)
+             ========================================================= -->
+        <section id="contato" class="py-20 sm:py-28">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="glass-panel rounded-3xl p-7 sm:p-12 text-center reveal">
+                    <p class="font-mono text-xs tracking-[0.22em] uppercase text-sky-400 mb-3">06 / Contato</p>
+                    <h2 class="font-display font-bold text-3xl sm:text-4xl text-white max-w-2xl mx-auto leading-tight">
+                        Se a sua marca precisa de conteúdo com presença, pensamento e direção, <span class="text-electric-gradient">vamos conversar.</span>
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-3 max-w-xl mx-auto">
+                        Atendimento em Recife e Região Metropolitana. Escolha o caminho ideal para o seu momento:
+                    </p>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8 text-left">
+                        <a
+                            href="https://wa.me/5581995250214?text=Ol%C3%A1%20Jo%C3%A3o%20Paulo!%20Vi%20seu%20portf%C3%B3lio%20e%20tenho%20uma%20empresa/marca.%20Quero%20conversar%20sobre%20produ%C3%A7%C3%A3o%20de%20conte%C3%BAdo%20para%20o%20meu%20neg%C3%B3cio."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group p-6 rounded-2xl bg-sky-500/10 border border-sky-400/35 hover:border-sky-300 hover:bg-sky-500/15 transition flex flex-col justify-between"
+                        >
+                            <div>
+                                <span class="text-[11px] font-mono uppercase tracking-wider text-sky-300">Para Empresas & Marcas</span>
+                                <h3 class="font-display font-bold text-lg text-white mt-1.5">Quero elevar o conteúdo do meu negócio</h3>
+                                <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">Visitas, roteiro, gravação, edição, postagem e manutenção do perfil.</p>
+                            </div>
+                            <span class="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-sky-300 group-hover:translate-x-1 transition-transform">
+                                Chamar no WhatsApp →
+                            </span>
+                        </a>
+
+                        <a
+                            href="https://wa.me/5581995250214?text=Ol%C3%A1%20Jo%C3%A3o%20Paulo!%20Falo%20de%20uma%20ag%C3%AAncia/equipe%20de%20marketing%20e%20gostaria%20de%20conversar%20sobre%20parceria%20em%20capta%C3%A7%C3%A3o%20e%20produ%C3%A7%C3%A3o%20de%20conte%C3%BAdo."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="group p-6 rounded-2xl bg-indigo-500/10 border border-indigo-400/35 hover:border-indigo-300 hover:bg-indigo-500/15 transition flex flex-col justify-between"
+                        >
+                            <div>
+                                <span class="text-[11px] font-mono uppercase tracking-wider text-indigo-300">Para Agências & Equipes</span>
+                                <h3 class="font-display font-bold text-lg text-white mt-1.5">Busco um videomaker/creator ágil</h3>
+                                <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">Parceria para captação externa em Recife/RM, edição ágil e demandas criativas.</p>
+                            </div>
+                            <span class="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-indigo-300 group-hover:translate-x-1 transition-transform">
+                                Chamar no WhatsApp →
+                            </span>
+                        </a>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-center gap-3">
+                        <button id="open-briefing-btn" type="button" class="btn-primary px-5 py-3 rounded-full text-sm font-medium text-white inline-flex items-center gap-2">
+                            <span>Montar Briefing Rápido</span>
+                        </button>
+
+                        <a href="https://wa.me/5581995250214" target="_blank" rel="noopener noreferrer" class="btn-secondary px-5 py-3 rounded-full text-sm text-slate-200 inline-flex items-center gap-2">
+                            <span>(81) 99525-0214</span>
+                        </a>
+
+                        <a href="mailto:joaopaulodantas150@gmail.com" class="btn-secondary px-5 py-3 rounded-full text-sm text-slate-200 inline-flex items-center gap-2">
+                            <span>joaopaulodantas150@gmail.com</span>
+                        </a>
+
+                        <button id="copy-email-btn" type="button" class="px-4 py-3 rounded-full border border-white/10 bg-white/5 hover:bg-white/10 text-xs font-mono text-sky-300 transition">
+                            Copiar e-mail
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+         RODAPÉ
+         ========================================================= -->
+    <footer class="relative z-10 border-t border-white/5 bg-[#02050E]/80 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+            <div class="flex items-center gap-2.5">
+                <span class="font-display font-bold text-white">JPI</span>
+                <span class="text-slate-600">|</span>
+                <span>João Paulo Ivo</span>
+            </div>
+            <p class="font-mono text-slate-400">Content Creator • Videomaker • Recife/PE</p>
+            <p>© <span id="year-now"></span> João Paulo Domingos Dantas Ivo</p>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         MODAL DE VÍDEO (PROPORÇÃO ORIGINAL + FICHA ESTRATÉGICA)
+         ========================================================= -->
+    <div id="video-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-slate-950/90 backdrop-blur-xl">
+        <div class="relative w-full max-w-5xl max-h-[92vh] overflow-y-auto rounded-3xl bg-[#060D1E] border border-sky-400/25 shadow-2xl">
+            <button id="close-video-modal" type="button" aria-label="Fechar vídeo" class="absolute top-4 right-4 z-30 w-10 h-10 rounded-full bg-slate-900/90 border border-white/15 text-slate-200 hover:text-white hover:border-sky-400/50 flex items-center justify-center transition">
+                ✕
+            </button>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+                <div class="lg:col-span-6 bg-black flex flex-col items-center justify-center relative min-h-[340px] sm:min-h-[460px] max-h-[78vh]">
+                    <video id="modal-video-player" class="w-full h-full max-h-[74vh] object-contain bg-black" controls playsinline preload="metadata"></video>
+
+                    <div id="modal-video-missing" class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-slate-950/95">
+                        <div class="w-12 h-12 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-300 mb-3">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5l4.72-4.72a.75.75 0 011.28.53v11.38a.75.75 0 01-1.28.53l-4.72-4.72M4.5 18.75h9a2.25 2.25 0 002.25-2.25v-9a2.25 2.25 0 00-2.25-2.25h-9A2.25 2.25 0 002.25 7.5v9a2.25 2.25 0 002.25 2.25z"/>
+                            </svg>
+                        </div>
+                        <p class="font-display font-semibold text-white text-base mb-1">Vídeo ainda não conectado nesta prévia</p>
+                        <p class="text-xs text-slate-400 max-w-xs mb-4">
+                            Anexe o arquivo deste projeto abaixo — ele ficará salvo automaticamente neste navegador.
+                        </p>
+                        <label for="local-video-upload" class="cursor-pointer btn-primary px-4 py-2.5 rounded-full text-xs font-semibold text-white">
+                            Anexar e salvar este vídeo
+                        </label>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 p-6 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-2.5 mb-2">
+                            <span id="modal-category" class="px-2.5 py-1 rounded-full bg-sky-500/15 border border-sky-400/30 text-[11px] font-mono uppercase tracking-wider text-sky-300"></span>
+                            <span id="modal-duration" class="text-xs font-mono text-slate-400"></span>
+                        </div>
+                        <h3 id="modal-title" class="font-display font-bold text-xl sm:text-2xl text-white mb-5 pr-8"></h3>
+
+                        <div class="space-y-3.5 text-sm">
+                            <div class="p-3.5 rounded-2xl bg-white/[0.03] border border-white/5">
+                                <p class="text-[11px] font-mono uppercase tracking-wider text-sky-400 mb-1">Objetivo</p>
+                                <p id="modal-objetivo" class="text-slate-200 leading-relaxed"></p>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-white/[0.03] border border-white/5">
+                                <p class="text-[11px] font-mono uppercase tracking-wider text-indigo-300 mb-1">Conceito</p>
+                                <p id="modal-conceito" class="text-slate-200 leading-relaxed"></p>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-white/[0.03] border border-white/5">
+                                <p class="text-[11px] font-mono uppercase tracking-wider text-amber-300 mb-1">Estratégia Aplicada</p>
+                                <p id="modal-estrategia" class="text-slate-200 leading-relaxed"></p>
+                            </div>
+                            <div class="p-3.5 rounded-2xl bg-sky-500/[0.06] border border-sky-400/20">
+                                <p class="text-[11px] font-mono uppercase tracking-wider text-sky-300 mb-2">Ferramentas Utilizadas</p>
+                                <div class="space-y-2 text-xs text-slate-200 leading-relaxed">
+                                    <p>
+                                        <strong class="text-white font-semibold">CapCut Pro:</strong>
+                                        <span id="modal-capcut"></span>
+                                    </p>
+                                    <p>
+                                        <strong class="text-emerald-300 font-semibold">ChatGPT Pro (Legenda):</strong>
+                                        <span id="modal-chatgpt"></span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-5 border-t border-white/10 space-y-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex items-center gap-2">
+                                <button id="modal-prev" type="button" class="px-3.5 py-2 rounded-full border border-white/10 bg-white/5 hover:bg-white/10 text-xs text-slate-200 transition">← Anterior</button>
+                                <button id="modal-next" type="button" class="px-3.5 py-2 rounded-full border border-white/10 bg-white/5 hover:bg-white/10 text-xs text-slate-200 transition">Próximo →</button>
+                            </div>
+
+                            <label for="local-video-upload" class="cursor-pointer px-3.5 py-2 rounded-full border border-sky-400/30 bg-sky-500/10 hover:bg-sky-500/20 text-xs text-sky-200 transition">
+                                Anexar / Trocar arquivo
+                            </label>
+                            <input id="local-video-upload" type="file" accept="video/*" class="hidden">
+                        </div>
+
+                        <a id="modal-whatsapp" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary w-full py-3 rounded-full text-center font-display font-semibold text-sm text-white block">
+                            Quero um vídeo nessa linha para minha marca
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         MODAL DE BRIEFING RÁPIDO (ENVIA DIRETO NO WHATSAPP)
+         ========================================================= -->
+    <div id="briefing-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/85 backdrop-blur-xl">
+        <div class="relative w-full max-w-lg rounded-3xl bg-[#071024] border border-sky-400/25 p-6 sm:p-8 shadow-2xl">
+            <button id="close-briefing-modal" type="button" aria-label="Fechar" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-white/5 border border-white/10 text-slate-300 hover:text-white flex items-center justify-center">✕</button>
+
+            <p class="font-mono text-xs uppercase tracking-[0.2em] text-sky-400 mb-1">Briefing Rápido</p>
+            <h3 class="font-display font-bold text-2xl text-white mb-5">Vamos planejar seu conteúdo</h3>
+
+            <form id="briefing-form" class="space-y-4 text-sm">
+                <div>
+                    <label for="bf-nome" class="block text-xs text-slate-400 mb-1.5">Seu nome ou empresa</label>
+                    <input id="bf-nome" type="text" required placeholder="Ex: Maria • Restaurante X" class="w-full px-4 py-3 rounded-xl bg-slate-950/80 border border-white/10 text-white focus:outline-none focus:border-sky-400">
+                </div>
+                <div>
+                    <label for="bf-perfil" class="block text-xs text-slate-400 mb-1.5">Você representa</label>
+                    <select id="bf-perfil" class="w-full px-4 py-3 rounded-xl bg-slate-950/80 border border-white/10 text-white focus:outline-none focus:border-sky-400">
+                        <option value="Empresa / Marca">Empresa / Marca</option>
+                        <option value="Agência / Equipe de Marketing">Agência / Equipe de Marketing</option>
+                        <option value="Evento / Projeto Pontual">Evento / Projeto Pontual</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="bf-objetivo" class="block text-xs text-slate-400 mb-1.5">Principal objetivo</label>
+                    <select id="bf-objetivo" class="w-full px-4 py-3 rounded-xl bg-slate-950/80 border border-white/10 text-white focus:outline-none focus:border-sky-400">
+                        <option value="Produção completa mensal (visita, gravação, edição e postagem)">Produção completa mensal</option>
+                        <option value="Vídeos Food Porn / Ambientação">Vídeos Food Porn / Ambientação</option>
+                        <option value="Memes & Trends para engajamento">Memes & Trends para engajamento</option>
+                        <option value="Campanha sazonal / Lançamento">Campanha sazonal / Lançamento</option>
+                        <option value="Cobertura de evento Real-Time">Cobertura de evento Real-Time</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-primary w-full py-3.5 rounded-full font-display font-semibold text-white">
+                    Enviar briefing no WhatsApp →
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div id="toast" class="pointer-events-none fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] px-4 py-2.5 rounded-full bg-slate-900/95 border border-sky-400/40 text-xs font-medium text-sky-100 shadow-xl opacity-0 translate-y-3 transition-all duration-300"></div>
+
+    <script>
+        (function () {
+            'use strict';
+
+            const yearEl = document.getElementById('year-now');
+            if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+            const toastEl = document.getElementById('toast');
+            let toastTimer = null;
+            function showToast(msg) {
+                if (!toastEl) return;
+                toastEl.textContent = msg;
+                toastEl.classList.remove('opacity-0', 'translate-y-3');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => {
+                    toastEl.classList.add('opacity-0', 'translate-y-3');
+                }, 2800);
+            }
+
+            // =========================================================
+            // INDEXEDDB — SALVAMENTO PERSISTENTE
+            // =========================================================
+            const DB_NAME = 'jpi_portfolio_media_db';
+            const STORE_NAME = 'media_blobs';
+
+            function openMediaDB() {
+                return new Promise((resolve, reject) => {
+                    if (!('indexedDB' in window)) {
+                        reject(new Error('IndexedDB indisponível'));
+                        return;
+                    }
+                    const request = indexedDB.open(DB_NAME, 1);
+                    request.onupgradeneeded = (event) => {
+                        const db = event.target.result;
+                        if (!db.objectStoreNames.contains(STORE_NAME)) {
+                            db.createObjectStore(STORE_NAME);
+                        }
+                    };
+                    request.onsuccess = () => resolve(request.result);
+                    request.onerror = () => reject(request.error);
+                });
+            }
+
+            async function saveMediaBlob(key, blob) {
+                try {
+                    const db = await openMediaDB();
+                    return new Promise((resolve, reject) => {
+                        const tx = db.transaction(STORE_NAME, 'readwrite');
+                        tx.objectStore(STORE_NAME).put(blob, key);
+                        tx.oncomplete = () => resolve(true);
+                        tx.onerror = () => reject(tx.error);
+                    });
+                } catch (err) {
+                    return false;
+                }
+            }
+
+            async function loadMediaBlob(key) {
+                try {
+                    const db = await openMediaDB();
+                    return new Promise((resolve) => {
+                        const tx = db.transaction(STORE_NAME, 'readonly');
+                        const req = tx.objectStore(STORE_NAME).get(key);
+                        req.onsuccess = () => resolve(req.result || null);
+                        req.onerror = () => resolve(null);
+                    });
+                } catch (err) {
+                    return null;
+                }
+            }
+
+            // =========================================================
+            // FOTO DO HERO
+            // =========================================================
+            const heroImg = document.getElementById('hero-portrait-img');
+            const heroFrame = document.getElementById('portrait-frame');
+            const heroFallback = document.getElementById('hero-portrait-fallback');
+            const heroPhotoInput = document.getElementById('hero-photo-input');
+            const fallbackPhotoChain = [
+                'watermarked_img_15164444592270593888.jpg',
+                'watermarked_img_15164444592270593888.jpg.jpeg',
+                'watermarked_img_15164444592270593888.jpeg'
+            ];
+            let fallbackIdx = 0;
+
+            function adaptPortraitFrame() {
+                if (!heroImg || !heroFrame || !heroImg.naturalWidth || !heroImg.naturalHeight) return;
+                const rawRatio = heroImg.naturalWidth / heroImg.naturalHeight;
+                const clampedRatio = Math.max(0.68, Math.min(1.18, rawRatio));
+                heroFrame.style.aspectRatio = clampedRatio.toFixed(3);
+            }
+
+            if (heroImg) {
+                heroImg.addEventListener('error', () => {
+                    fallbackIdx++;
+                    if (fallbackIdx < fallbackPhotoChain.length) {
+                        heroImg.src = fallbackPhotoChain[fallbackIdx];
+                    } else {
+                        heroImg.classList.add('hidden');
+                        if (heroFallback) heroFallback.classList.remove('hidden');
+                    }
+                });
+
+                heroImg.addEventListener('load', () => {
+                    heroImg.classList.remove('hidden');
+                    if (heroFallback) heroFallback.classList.add('hidden');
+                    adaptPortraitFrame();
+                });
+            }
+
+            (async () => {
+                const savedPhoto = await loadMediaBlob('hero_portrait');
+                if (savedPhoto && heroImg) {
+                    heroImg.src = URL.createObjectURL(savedPhoto);
+                    heroImg.classList.remove('hidden');
+                    if (heroFallback) heroFallback.classList.add('hidden');
+                }
+            })();
+
+            if (heroPhotoInput) {
+                heroPhotoInput.addEventListener('change', async (e) => {
+                    const file = e.target.files && e.target.files[0];
+                    if (!file) return;
+                    if (heroImg) {
+                        heroImg.src = URL.createObjectURL(file);
+                        heroImg.classList.remove('hidden');
+                    }
+                    if (heroFallback) heroFallback.classList.add('hidden');
+                    const saved = await saveMediaBlob('hero_portrait', file);
+                    showToast(saved ? 'Foto adaptada às órbitas e salva!' : 'Foto carregada nesta sessão.');
+                });
+            }
+
+            // =========================================================
+            // DADOS DOS 6 PROJETOS REAIS
+            // =========================================================
+            const projects = [
+                {
+                    id: 'video-1',
+                    category: 'food',
+                    categoryLabel: 'Food Porn',
+                    title: 'Parmegiana • Apelo Sensorial',
+                    duration: '0:18',
+                    src: 'video1.mp4.mov',
+                    accent: 'from-amber-500/30 via-orange-950/60 to-slate-950',
+                    objetivo: 'Despertar desejo imediato e aumentar salvamentos e pedidos de pratos carro-chefe.',
+                    conceito: 'Plano fechado valorizando a cascata de queijo gratinado, brilho do molho e contraste de texturas.',
+                    estrategia: 'Abertura direta no momento mais apetitoso nos primeiros 2 segundos para travar o scroll e gerar resposta sensorial.',
+                    capcut: 'Rampa de velocidade suave no caimento do queijo, ajuste de cor quente (realce de contraste e nitidez), estabilização e sincronização de trilha.',
+                    chatgpt: 'Legenda Sensorial de Desejo — curta, com palavras que ativam o paladar e CTA direto convidando para marcar quem vai dividir o prato.'
+                },
+                {
+                    id: 'video-2',
+                    category: 'sazonal',
+                    categoryLabel: 'Sazonais & Campanhas',
+                    title: 'Oferta & Black Friday • Gastronomia',
+                    duration: '0:15',
+                    src: 'video2.mp4.mov',
+                    accent: 'from-sky-500/30 via-blue-950/60 to-slate-950',
+                    objetivo: 'Comunicar oferta promocional de forma humana e gerar senso de urgência real.',
+                    conceito: 'Abordagem direta saindo da cozinha com o prato na mão, unindo rosto confiável + close final irresistível.',
+                    estrategia: 'Substituir avisos estáticos por fala natural, escassez (“zerar o estoque”) e corte rápido para o produto.',
+                    capcut: 'Cortes secos para manter ritmo dinâmico, tratamento de áudio de voz com redução de ruído, zoom sutil na fala-chave e transição limpa para o close.',
+                    chatgpt: 'Legenda de Urgência & Conversão — headline forte destacando a oferta limitada, condições claras e CTA imediato para pedido.'
+                },
+                {
+                    id: 'video-3',
+                    category: 'realtime',
+                    categoryLabel: 'Real-Time & Eventos',
+                    title: 'Cobertura Esportiva • Evento OAB',
+                    duration: '0:17',
+                    src: 'video3.mp4.mov',
+                    accent: 'from-indigo-500/30 via-slate-900/70 to-slate-950',
+                    objetivo: 'Registrar a energia do evento institucional em tempo real com ritmo dinâmico e credibilidade.',
+                    conceito: 'Narrativa crescente: preparação da equipe, união antes do jogo e ação em campo sincronizada na batida.',
+                    estrategia: 'Cortes curtos, transições luminosas sutis e leitura ágil de cena para entrega rápida ainda no calor do evento.',
+                    capcut: 'Marcação de batidas (beat sync), transições de flash luminoso, curvas de velocidade nos lances e correção de exposição em ambiente externo.',
+                    chatgpt: 'Legenda Institucional & Energia — tom posturado valorizando espírito de equipe, credibilidade do evento e incentivo a compartilhamentos.'
+                },
+                {
+                    id: 'video-4',
+                    category: 'food',
+                    categoryLabel: 'Food Porn',
+                    title: 'Espetinhos na Brasa • Textura & Suculência',
+                    duration: '0:09',
+                    src: 'video4.mp4.mov',
+                    accent: 'from-amber-600/30 via-stone-900/70 to-slate-950',
+                    objetivo: 'Gerar alto índice de replay (loop) e desejo instantâneo em poucos segundos.',
+                    conceito: 'Foco total na suculência da carne, acompanhamento e movimento da faca soltando o espeto.',
+                    estrategia: 'Duração enxuta de 9 segundos com ritmo musical envolvente para maximizar retenção média acima de 100%.',
+                    capcut: 'Enquadramento dinâmico, micro-ajustes de saturação e brilho para destacar a suculência e recorte preciso no ponto alto da música.',
+                    chatgpt: 'Legenda Curta de Retenção — uma frase direta de alto impacto + chamada rápida para enviar no grupo de amigos.'
+                },
+                {
+                    id: 'video-5',
+                    category: 'sazonal',
+                    categoryLabel: 'Sazonais & Campanhas',
+                    title: 'Árvore de Natal Premium • Entrega Final',
+                    duration: '0:31',
+                    src: 'video5.mp4.mov',
+                    accent: 'from-rose-500/25 via-slate-900/70 to-slate-950',
+                    objetivo: 'Demonstrar o padrão de acabamento e transformar um serviço sazonal em objeto de desejo.',
+                    conceito: 'Do detalhe artesanal da montagem à revelação do ambiente completo, unindo emoção e alto padrão.',
+                    estrategia: 'Aplicação do olhar de Arquitetura para luz, proporção e detalhes personalizados que justificam o ticket premium.',
+                    capcut: 'Sequência narrativa por camadas (detalhe → revelação), color grading aconchegante, estabilização fluida e transições suaves no tempo da música.',
+                    chatgpt: 'Legenda Aspiracional Premium — storytelling leve focado em exclusividade, cuidado nos detalhes e CTA para agendamento sazonal.'
+                },
+                {
+                    id: 'video-6',
+                    category: 'meme',
+                    categoryLabel: 'Memes & Trends',
+                    title: '“Quando chego 5 min atrasado” • Nicho Local',
+                    duration: '0:18',
+                    src: 'video6.mp4.mov',
+                    accent: 'from-cyan-500/30 via-indigo-950/60 to-slate-950',
+                    objetivo: 'Explodir alcance orgânico e humanizar a marca com humor leve de identificação imediata.',
+                    conceito: 'Situação universal do trabalho adaptada para a equipe real da pizzaria, expondo o ambiente sem parecer propaganda.',
+                    estrategia: 'Gancho visual claro no topo da tela, timing cômico nos cortes e participação genuína da equipe para gerar compartilhamentos.',
+                    capcut: 'Tipografia de impacto no topo (hook visual), cortes no timing exato das reações, nivelamento de áudio das falas e ritmo ágil de retenção.',
+                    chatgpt: 'Legenda Interativa de Humor — provocação leve perguntando quem da equipe é assim, estimulando marcações nos comentários.'
+                }
+            ];
+
+            // =========================================================
+            // DADOS E RENDERIZAÇÃO DAS 6 EMPRESAS ATENDIDAS
+            // =========================================================
+            const companies = [
+                {
+                    id: 'company-kanpai',
+                    name: 'Kanpai',
+                    initials: 'KP',
+                    category: 'Sushi & Lounge',
+                    logoSrc: 'logo-kanpai.png.jpeg',
+                    description: 'Pesquisa constante de referências e tendências, captação presencial, edição estratégica de vídeos e publicação completa no feed com foco em posicionamento e desejo.'
+                },
+                {
+                    id: 'company-garden',
+                    name: 'Garden Café',
+                    initials: 'GC',
+                    category: 'Cafeteria Regional Temática',
+                    logoSrc: 'logo-garden.png.jpeg',
+                    description: 'Busca contínua de tendências, edição de vídeos, criação de artes e publicação completa — cuidando de legenda, escolha de áudio, timing de postagem e hashtags.'
+                },
+                {
+                    id: 'company-daniel',
+                    name: 'Daniel Paulista Pizzaria',
+                    initials: 'DP',
+                    category: 'Pizzaria',
+                    logoSrc: 'logo-daniel.png.jpeg',
+                    description: 'Administração completa do perfil com pesquisa de referências, roteiro, gravação, edição, criação de artes para avisos e eventos, e postagens no feed e stories matinais.'
+                },
+                {
+                    id: 'company-madale',
+                    name: 'Madalê Confeitaria',
+                    initials: 'MC',
+                    category: 'Confeitaria',
+                    logoSrc: 'logo-madale.png.jpeg',
+                    description: 'Pesquisa ativa de referências e tendências, elaboração de roteiros, gravação presencial, edição de vídeos e publicação completa no feed e nos stories.'
+                },
+                {
+                    id: 'company-manos',
+                    name: 'Manos Bar Le Parc',
+                    initials: 'MB',
+                    category: 'Sushi, Pizza & Hambúrguer Artesanal',
+                    logoSrc: 'logo-manos.png.jpeg',
+                    description: 'Gestão completa do perfil envolvendo pesquisa de tendências, roteiro, captação, edição de vídeos, artes para avisos e eventos, além de publicações no feed e stories matinais.'
+                },
+                {
+                    id: 'company-appetite',
+                    name: 'Appetite Gourmet',
+                    initials: 'AG',
+                    category: 'Alimentação Escolar • Colégios de PE',
+                    logoSrc: 'logo-appetite.png.jpeg',
+                    description: 'Administração completa de conteúdo com busca de referências, roteiro, gravação, edição, criação de artes para comunicados e eventos, e postagens no feed e stories matinais.'
+                }
+            ];
+
+            const companiesGrid = document.getElementById('companies-grid');
+            async function renderCompanies() {
+                if (!companiesGrid) return;
+                companiesGrid.innerHTML = '';
+
+                for (const company of companies) {
+                    const savedLogo = await loadMediaBlob(company.id);
+                    const logoUrl = savedLogo ? URL.createObjectURL(savedLogo) : company.logoSrc;
+
+                    const card = document.createElement('article');
+                    card.className = 'glass-panel rounded-2xl p-6 flex flex-col justify-between reveal is-visible';
+                    card.innerHTML = `
+                        <div>
+                            <div class="flex items-center gap-4 mb-4">
+                                <label for="upload-${company.id}" title="Trocar logo de ${company.name}" class="cursor-pointer relative w-14 h-14 shrink-0 rounded-2xl bg-slate-900/90 border border-white/15 hover:border-sky-400/50 overflow-hidden flex items-center justify-center transition">
+                                    <img src="${logoUrl}" alt="Logo ${company.name}" class="company-logo-img w-full h-full object-cover" />
+                                    <span class="company-logo-fallback hidden font-display font-bold text-sm text-sky-300">${company.initials}</span>
+                                </label>
+                                <input id="upload-${company.id}" type="file" accept="image/*" class="hidden">
+                                <div>
+                                    <h3 class="font-display font-bold text-lg text-white leading-tight">${company.name}</h3>
+                                    <p class="text-[11px] font-mono uppercase tracking-wider text-sky-400 mt-0.5">${company.category}</p>
+                                </div>
+                            </div>
+                            <p class="text-sm text-slate-300 leading-relaxed">${company.description}</p>
+                        </div>
+                    `;
+
+                    const imgEl = card.querySelector('.company-logo-img');
+                    const fallbackEl = card.querySelector('.company-logo-fallback');
+                    const inputEl = card.querySelector(`#upload-${company.id}`);
+
+                    if (imgEl && fallbackEl) {
+                        imgEl.addEventListener('error', () => {
+                            imgEl.classList.add('hidden');
+                            fallbackEl.classList.remove('hidden');
+                        });
+                    }
+
+                    if (inputEl && imgEl && fallbackEl) {
+                        inputEl.addEventListener('change', async (e) => {
+                            const file = e.target.files && e.target.files[0];
+                            if (!file) return;
+                            imgEl.src = URL.createObjectURL(file);
+                            imgEl.classList.remove('hidden');
+                            fallbackEl.classList.add('hidden');
+                            const saved = await saveMediaBlob(company.id, file);
+                            showToast(saved ? `Logo de ${company.name} atualizada!` : 'Logo carregada nesta sessão.');
+                        });
+                    }
+
+                    companiesGrid.appendChild(card);
+                }
+            }
+            renderCompanies();
+
+            // =========================================================
+            // VÍDEO DA TRAJETÓRIA
+            // =========================================================
+            const storyVideoStage = document.getElementById('story-video-stage');
+            const storyVideoInput = document.getElementById('story-video-input');
+            const storyVideoPlayer = document.getElementById('story-video-player');
+            const storyVideoPlaceholder = document.getElementById('story-video-placeholder');
+            const storyVideoSwap = document.getElementById('story-video-swap');
+            const storyFallbackChain = ['video-trajetoria.mp4.mov', 'video-trajetoria.mp4', 'video-trajetoria.mov'];
+            let storyFallbackIdx = 0;
+
+            if (storyVideoStage) {
+                storyVideoStage.addEventListener('mousemove', (e) => {
+                    const rect = storyVideoStage.getBoundingClientRect();
+                    storyVideoStage.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+                    storyVideoStage.style.setProperty('--my', `${e.clientY - rect.top}px`);
+                });
+            }
+
+            function showStoryVideo(url) {
+                if (!storyVideoPlayer) return;
+                storyVideoPlayer.src = url;
+                storyVideoPlayer.classList.remove('hidden');
+                if (storyVideoPlaceholder) storyVideoPlaceholder.classList.add('hidden');
+                if (storyVideoSwap) {
+                    storyVideoSwap.classList.remove('hidden');
+                    storyVideoSwap.classList.add('flex');
+                }
+            }
+
+            function hideStoryVideo() {
+                if (storyVideoPlayer) storyVideoPlayer.classList.add('hidden');
+                if (storyVideoPlaceholder) storyVideoPlaceholder.classList.remove('hidden');
+                if (storyVideoSwap) {
+                    storyVideoSwap.classList.add('hidden');
+                    storyVideoSwap.classList.remove('flex');
+                }
+            }
+
+            if (storyVideoPlayer) {
+                storyVideoPlayer.addEventListener('error', () => {
+                    storyFallbackIdx++;
+                    if (storyFallbackIdx < storyFallbackChain.length) {
+                        storyVideoPlayer.src = storyFallbackChain[storyFallbackIdx];
+                    } else {
+                        hideStoryVideo();
+                    }
+                });
+
+                storyVideoPlayer.addEventListener('loadeddata', () => {
+                    storyVideoPlayer.classList.remove('hidden');
+                    if (storyVideoPlaceholder) storyVideoPlaceholder.classList.add('hidden');
+                    if (storyVideoSwap) {
+                        storyVideoSwap.classList.remove('hidden');
+                        storyVideoSwap.classList.add('flex');
+                    }
+                });
+            }
+
+            (async () => {
+                const savedStoryVideo = await loadMediaBlob('story_video');
+                if (savedStoryVideo) {
+                    showStoryVideo(URL.createObjectURL(savedStoryVideo));
+                }
+            })();
+
+            if (storyVideoInput) {
+                storyVideoInput.addEventListener('change', async (e) => {
+                    const file = e.target.files && e.target.files[0];
+                    if (!file) return;
+                    showStoryVideo(URL.createObjectURL(file));
+                    if (storyVideoPlayer) storyVideoPlayer.load();
+                    const saved = await saveMediaBlob('story_video', file);
+                    showToast(saved ? 'Vídeo salvo no navegador!' : 'Vídeo carregado nesta sessão.');
+                    storyVideoInput.value = '';
+                });
+            }
+
+            // =========================================================
+            // RENDERIZAÇÃO DA GRADE 4:5 UNIFORME
+            // =========================================================
+            const videoGrid = document.getElementById('video-grid');
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const projectObjectUrls = {};
+            let currentFilter = 'all';
+            let currentProjectIndex = 0;
+
+            function getFilteredProjects() {
+                if (currentFilter === 'all') return projects;
+                return projects.filter((p) => p.category === currentFilter);
+            }
+
+            async function getResolvedProjectSrc(project) {
+                if (projectObjectUrls[project.id]) {
+                    return projectObjectUrls[project.id];
+                }
+                const savedBlob = await loadMediaBlob(project.id);
+                if (savedBlob) {
+                    const blobUrl = URL.createObjectURL(savedBlob);
+                    projectObjectUrls[project.id] = blobUrl;
+                    return blobUrl;
+                }
+                return project.src;
+            }
+
+            async function renderVideoGrid() {
+                if (!videoGrid) return;
+                const list = getFilteredProjects();
+                videoGrid.innerHTML = '';
+
+                for (const project of list) {
+                    const resolvedSrc = await getResolvedProjectSrc(project);
+                    const realIndex = projects.findIndex((p) => p.id === project.id);
+
+                    const card = document.createElement('article');
+                    card.className = 'video-card group reveal is-visible';
+                    card.setAttribute('tabindex', '0');
+                    card.setAttribute('role', 'button');
+                    card.setAttribute('aria-label', `Abrir vídeo: ${project.title}`);
+
+                    card.innerHTML = `
+                        <div class="absolute inset-0 bg-gradient-to-br ${project.accent}"></div>
+
+                        <video
+                            class="card-media absolute inset-0 w-full h-full object-cover"
+                            src="${resolvedSrc}"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata"
+                        ></video>
+
+                        <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#030712] via-[#030712]/35 to-transparent z-[2]"></div>
+
+                        <div class="relative z-10 p-4 flex items-center justify-between">
+                            <span class="px-2.5 py-1 rounded-full bg-slate-950/75 border border-white/10 text-[10px] font-mono uppercase tracking-wider text-sky-300 backdrop-blur-md">
+                                ${project.categoryLabel}
+                            </span>
+                            <span class="px-2 py-0.5 rounded-full bg-slate-950/75 border border-white/10 text-[10px] font-mono text-slate-300 backdrop-blur-md">
+                                ${project.duration}
+                            </span>
+                        </div>
+
+                        <div class="pointer-events-none absolute inset-0 z-10 flex items-center justify-center">
+                            <div class="play-ring w-14 h-14 rounded-full bg-slate-950/65 border border-white/25 flex items-center justify-center text-white backdrop-blur-md">
+                                <svg class="w-5 h-5 translate-x-0.5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="absolute bottom-0 inset-x-0 z-10 p-4 sm:p-5">
+                            <h3 class="font-display font-bold text-base sm:text-lg text-white leading-snug mb-1">
+                                ${project.title}
+                            </h3>
+                            <p class="text-xs text-slate-300 line-clamp-2 mb-2.5">
+                                ${project.objetivo}
+                            </p>
+                            <span class="inline-flex items-center gap-1.5 text-[11px] font-mono text-sky-300 group-hover:text-sky-200 transition">
+                                <span>Clique para ver o conceito</span>
+                                <span class="group-hover:translate-x-1 transition-transform">→</span>
+                            </span>
+                        </div>
+                    `;
+
+                    const previewVideo = card.querySelector('video');
+                    if (previewVideo) {
+                        previewVideo.addEventListener('error', () => {
+                            previewVideo.classList.add('hidden');
+                        });
+                    }
+
+                    card.addEventListener('mousemove', (e) => {
+                        const rect = card.getBoundingClientRect();
+                        card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+                        card.style.setProperty('--my', `${e.clientY - rect.top}px`);
+                    });
+
+                    card.addEventListener('mouseenter', () => {
+                        if (previewVideo && !previewVideo.classList.contains('hidden')) {
+                            previewVideo.play().catch(() => {});
+                        }
+                    });
+
+                    card.addEventListener('mouseleave', () => {
+                        if (previewVideo) previewVideo.pause();
+                    });
+
+                    card.addEventListener('click', () => openVideoModal(realIndex));
+                    card.addEventListener('keydown', (e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            openVideoModal(realIndex);
+                        }
+                    });
+
+                    videoGrid.appendChild(card);
+                }
+            }
+
+            filterButtons.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    currentFilter = btn.dataset.filter || 'all';
+                    filterButtons.forEach((b) => {
+                        b.classList.remove('active', 'border-sky-400/60', 'bg-sky-500/20', 'text-white');
+                        b.classList.add('border-white/10', 'bg-white/5', 'text-slate-300');
+                    });
+                    btn.classList.add('active', 'border-sky-400/60', 'bg-sky-500/20', 'text-white');
+                    btn.classList.remove('border-white/10', 'bg-white/5', 'text-slate-300');
+                    renderVideoGrid();
+                });
+            });
+
+            renderVideoGrid();
+
+            // =========================================================
+            // MODAL DE VÍDEO
+            // =========================================================
+            const videoModal = document.getElementById('video-modal');
+            const closeVideoModalBtn = document.getElementById('close-video-modal');
+            const modalPlayer = document.getElementById('modal-video-player');
+            const modalMissing = document.getElementById('modal-video-missing');
+            const modalCategory = document.getElementById('modal-category');
+            const modalDuration = document.getElementById('modal-duration');
+            const modalTitle = document.getElementById('modal-title');
+            const modalObjetivo = document.getElementById('modal-objetivo');
+            const modalConceito = document.getElementById('modal-conceito');
+            const modalEstrategia = document.getElementById('modal-estrategia');
+            const modalCapcut = document.getElementById('modal-capcut');
+            const modalChatgpt = document.getElementById('modal-chatgpt');
+            const modalPrev = document.getElementById('modal-prev');
+            const modalNext = document.getElementById('modal-next');
+            const modalWhatsapp = document.getElementById('modal-whatsapp');
+            const localVideoUpload = document.getElementById('local-video-upload');
+
+            async function openVideoModal(index) {
+                if (!videoModal || !projects[index]) return;
+                currentProjectIndex = index;
+                const project = projects[index];
+
+                if (modalCategory) modalCategory.textContent = project.categoryLabel;
+                if (modalDuration) modalDuration.textContent = project.duration;
+                if (modalTitle) modalTitle.textContent = project.title;
+                if (modalObjetivo) modalObjetivo.textContent = project.objetivo;
+                if (modalConceito) modalConceito.textContent = project.conceito;
+                if (modalEstrategia) modalEstrategia.textContent = project.estrategia;
+                if (modalCapcut) modalCapcut.textContent = project.capcut;
+                if (modalChatgpt) modalChatgpt.textContent = project.chatgpt;
+
+                if (modalWhatsapp) {
+                    const msg = encodeURIComponent(
+                        `Olá João Paulo! Vi o projeto "${project.title}" no seu portfólio e quero um vídeo nessa linha para a minha marca.`
+                    );
+                    modalWhatsapp.href = `https://wa.me/5581995250214?text=${msg}`;
+                }
+
+                const resolvedSrc = await getResolvedProjectSrc(project);
+                if (modalMissing) modalMissing.classList.add('hidden');
+                if (modalPlayer) {
+                    modalPlayer.classList.remove('hidden');
+                    modalPlayer.src = resolvedSrc;
+                    modalPlayer.load();
+                    modalPlayer.play().catch(() => {});
+                }
+
+                videoModal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+
+            function closeVideoModal() {
+                if (!videoModal) return;
+                videoModal.classList.add('hidden');
+                document.body.style.overflow = '';
+                if (modalPlayer) {
+                    modalPlayer.pause();
+                    modalPlayer.removeAttribute('src');
+                    modalPlayer.load();
+                }
+            }
+
+            if (modalPlayer) {
+                modalPlayer.addEventListener('error', () => {
+                    if (videoModal && !videoModal.classList.contains('hidden')) {
+                        modalPlayer.classList.add('hidden');
+                        if (modalMissing) modalMissing.classList.remove('hidden');
+                    }
+                });
+            }
+
+            if (closeVideoModalBtn) closeVideoModalBtn.addEventListener('click', closeVideoModal);
+            if (videoModal) {
+                videoModal.addEventListener('click', (e) => {
+                    if (e.target === videoModal) closeVideoModal();
+                });
+            }
+
+            if (modalPrev) {
+                modalPrev.addEventListener('click', () => {
+                    openVideoModal((currentProjectIndex - 1 + projects.length) % projects.length);
+                });
+            }
+
+            if (modalNext) {
+                modalNext.addEventListener('click', () => {
+                    openVideoModal((currentProjectIndex + 1) % projects.length);
+                });
+            }
+
+            if (localVideoUpload) {
+                localVideoUpload.addEventListener('change', async (e) => {
+                    const file = e.target.files && e.target.files[0];
+                    const project = projects[currentProjectIndex];
+                    if (!file || !project) return;
+
+                    const blobUrl = URL.createObjectURL(file);
+                    projectObjectUrls[project.id] = blobUrl;
+
+                    if (modalMissing) modalMissing.classList.add('hidden');
+                    if (modalPlayer) {
+                        modalPlayer.classList.remove('hidden');
+                        modalPlayer.src = blobUrl;
+                        modalPlayer.load();
+                        modalPlayer.play().catch(() => {});
+                    }
+
+                    const saved = await saveMediaBlob(project.id, file);
+                    renderVideoGrid();
+                    showToast(saved ? 'Vídeo anexado e salvo no navegador!' : 'Vídeo carregado nesta sessão.');
+                    localVideoUpload.value = '';
+                });
+            }
+
+            // =========================================================
+            // CONTROLE DE ANIMAÇÕES, MENU MOBILE E SENSOR 3D
+            // =========================================================
+            const toggleMotionBtn = document.getElementById('toggle-motion');
+            const motionIconOn = document.getElementById('motion-icon-on');
+            const motionIconOff = document.getElementById('motion-icon-off');
+
+            if (toggleMotionBtn) {
+                toggleMotionBtn.addEventListener('click', () => {
+                    const paused = document.body.classList.toggle('animations-paused');
+                    if (motionIconOn) motionIconOn.classList.toggle('hidden', paused);
+                    if (motionIconOff) motionIconOff.classList.toggle('hidden', !paused);
+                    showToast(paused ? 'Animações pausadas' : 'Animações ativadas');
+                });
+            }
+
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    mobileMenu.classList.toggle('hidden');
+                });
+                mobileMenu.querySelectorAll('.mobile-link').forEach((link) => {
+                    link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+                });
+            }
+
+            const gyroBtn = document.getElementById('gyro-btn');
+            const orbitFront = document.getElementById('hero-orbit-front');
+            const orbitBack = document.getElementById('hero-orbit-back');
+            let gyroEnabled = false;
+
+            function handleDeviceOrientation(e) {
+                if (!gyroEnabled || document.body.classList.contains('animations-paused')) return;
+                const tiltX = Math.max(-12, Math.min(12, (e.gamma || 0) * 0.35));
+                const tiltY = Math.max(-12, Math.min(12, ((e.beta || 45) - 45) * 0.25));
+                if (orbitFront) orbitFront.style.transform = `translate3d(${tiltX}px, ${tiltY}px, 0)`;
+                if (orbitBack) orbitBack.style.transform = `translate3d(${-tiltX * 0.6}px, ${-tiltY * 0.6}px, 0)`;
+            }
+
+            if (gyroBtn) {
+                gyroBtn.addEventListener('click', async () => {
+                    try {
+                        if (typeof DeviceOrientationEvent !== 'undefined' && typeof DeviceOrientationEvent.requestPermission === 'function') {
+                            const res = await DeviceOrientationEvent.requestPermission();
+                            if (res !== 'granted') {
+                                showToast('Permissão do sensor não concedida.');
+                                return;
+                            }
+                        }
+                        gyroEnabled = !gyroEnabled;
+                        if (gyroEnabled) {
+                            window.addEventListener('deviceorientation', handleDeviceOrientation);
+                            showToast('Sensor 3D ativado!');
+                        } else {
+                            window.removeEventListener('deviceorientation', handleDeviceOrientation);
+                            if (orbitFront) orbitFront.style.transform = '';
+                            if (orbitBack) orbitBack.style.transform = '';
+                            showToast('Sensor 3D desativado.');
+                        }
+                    } catch (err) {
+                        showToast('Sensor 3D indisponível neste dispositivo.');
+                    }
+                });
+            }
+
+            // =========================================================
+            // BRIEFING RÁPIDO & CÓPIA DE E-MAIL
+            // =========================================================
+            const openBriefingBtn = document.getElementById('open-briefing-btn');
+            const briefingModal = document.getElementById('briefing-modal');
+            const closeBriefingBtn = document.getElementById('close-briefing-modal');
+            const briefingForm = document.getElementById('briefing-form');
+
+            function closeBriefingModal() {
+                if (!briefingModal) return;
+                briefingModal.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+
+            if (openBriefingBtn && briefingModal) {
+                openBriefingBtn.addEventListener('click', () => {
+                    briefingModal.classList.remove('hidden');
+                    document.body.style.overflow = 'hidden';
+                });
+            }
+            if (closeBriefingBtn) closeBriefingBtn.addEventListener('click', closeBriefingModal);
+            if (briefingModal) {
+                briefingModal.addEventListener('click', (e) => {
+                    if (e.target === briefingModal) closeBriefingModal();
+                });
+            }
+
+            if (briefingForm) {
+                briefingForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const nome = (document.getElementById('bf-nome')?.value || '').trim();
+                    const perfil = document.getElementById('bf-perfil')?.value || '';
+                    const objetivo = document.getElementById('bf-objetivo')?.value || '';
+                    const texto = encodeURIComponent(
+                        `Olá João Paulo! Vim pelo seu portfólio.\n\n• Nome/Empresa: ${nome}\n• Perfil: ${perfil}\n• Objetivo: ${objetivo}\n\nPodemos conversar?`
+                    );
+                    window.open(`https://wa.me/5581995250214?text=${texto}`, '_blank', 'noopener,noreferrer');
+                    closeBriefingModal();
+                    briefingForm.reset();
+                });
+            }
+
+            const copyEmailBtn = document.getElementById('copy-email-btn');
+            if (copyEmailBtn) {
+                copyEmailBtn.addEventListener('click', () => {
+                    const email = 'joaopaulodantas150@gmail.com';
+                    try {
+                        const ta = document.createElement('textarea');
+                        ta.value = email;
+                        ta.setAttribute('readonly', '');
+                        ta.style.position = 'fixed';
+                        ta.style.opacity = '0';
+                        document.body.appendChild(ta);
+                        ta.select();
+                        document.execCommand('copy');
+                        document.body.removeChild(ta);
+                        showToast('E-mail copiado: ' + email);
+                    } catch (err) {
+                        showToast('E-mail: ' + email);
+                    }
+                });
+            }
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    closeVideoModal();
+                    closeBriefingModal();
+                }
+            });
+
+            // =========================================================
+            // SCROLL REVEAL SUAVE
+            // =========================================================
+            const revealEls = document.querySelectorAll('.reveal');
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver(
+                    (entries) => {
+                        entries.forEach((entry) => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add('is-visible');
+                                observer.unobserve(entry.target);
+                            }
+                        });
+                    },
+                    { threshold: 0.12 }
+                );
+                revealEls.forEach((el) => observer.observe(el));
+            } else {
+                revealEls.forEach((el) => el.classList.add('is-visible'));
+            }
+        })();
+    </script>
+</body>
+</html>
